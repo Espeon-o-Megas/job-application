@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            align-items: stretch;
+            font-family: sans-serif;
+            padding:0px 15px;
+            font-size:9px;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            list-style-type: none;
+            padding: 0px;
+            align-items: stretch;
+        }
+        .line {
+            display: flex;
+            justify-content: flex-start;
+            margin:5px 10px;
+            gap: 7px;
+            flex-wrap:wrap;
+            font-weight:450;
+
+        }
+        .heading {
+            background-color: powderblue;
+            outline: solid black 1px;
+            text-align: center;
+            font-weight: bold;
+            font-size:16px;
+            flex: 1;
+            padding: 2px;
+            margin:10px AUTO;
+        }
+        .title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            padding: 10px 20px 0px;
+        }
+        
+        .fillbox {
+            flex: 1;
+        }
+        .fill {
+            border-bottom: solid black 0.5px;
+            min-width: 75px;
+            height: 13px;
+            flex:1;
+        }
+        .fill-set {
+            border-bottom: solid black 0.5px;
+            height: 13px;
+            flex:1;
+        }
+        .tip {
+            flex:0 0 fit-content;
+            font-weight: bold;
+            font-size:11px;
+        }
+        .subtitle {
+            font-weight: 500;
+            font-size: 8px;
+            display: flex;
+            justify-content: space-between;
+            margin-top:1px;
+            margin-bottom:1px;
+            margin-right:30px;
+            height:7px;
+        }
+        .emergency {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+        .checkbox {
+            height:10px;
+            width:10px;
+            border-radius:0px;
+            border: solid black 1px;
+            background-color: white;
+        }
+        #special-fill {
+            width: 75px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="title">EMPLOYMENT / JOB APPLICATION</div>
+    <ul class="container">
+        <li class="line">
+            <span class="heading">PERSONAL INFORMATION</span>
+        </li>
+        <li class="line">
+            <span class="tip">FULL NAME:</span>
+            <span class="fillbox">
+                <div class="fill"></div>
+                <div class="subtitle">
+                    <span>First</span>
+                    <span>Middle</span>
+                    <span>Last</span>
+                </div>
+            </span>
+            <span class="tip">DATE:</span>
+            <span class="fillbox">
+                <div class="fill"></div>
+            </span>
+        </li>
+        <li class="line">
+            <span class="tip">ADRESS:</span>
+            <div class="emergency">
+                <span class="fillbox">
+                    <div class="fill"></div>
+                    <div class="subtitle">
+                        <span>Street Adress</span>
+                        <span>Apt/Suite</span>
+                        <span></span>
+                    </div>
+                </span>
+                <span class="fillbox">
+                    <div class="fill"></div>
+                    <div class="subtitle">
+                        <span>City</span>
+                        <span>State</span>
+                        <span>Zip Code</span>
+                    </div>
+                </span>
+            </div>
+        </li>
+        <li class="line">
+            <span class="tip">E-MAIL:</span>
+            <span class="fillbox">
+                <div class="fill"></div>
+                <div class="subtitle">
+                    <span></span>
+                </div>
+            </span>
+            <span class="tip">PHONE:</span>
+            <span class="fillbox">
+                <div class="fill"></div>
+                <div class="subtitle">
+                    <span></span>
+                </div>
+            </span>
+        </li>
+        <li class="line">
+            <span class="tip">SOCIAL SECURITY NUMBER (SSN):</span>
+            <span class="fill"></span>
+        </li>
+        <li class="line">
+            <span class="tip">DATE ABVAILABLE:</span>
+            <span class="fillbox">
+                <div class="fill"></div>
+                <div class="subtitle">
+                    <span></span>
+                </div>
+            </span>
+            <span class="tip">DESIRED PAY: </span>
+            <span>$</span>
+            <span id="special-fill">
+                <div class="fill-set"></div>
+                <div class="subtitle">
+                    <span></span>
+                </div>
+            </span>
+            <span>
+                <button class="checkbox"></button> HOUR
+                <button class="checkbox"></button> SALARY
+            </span>
+        </li>
+        <li class="line">
+            <span class="tip">POSITION APPLIED FOR:</span>
+            <span class="fillbox">
+                <div class="fill"></div>
+                <div class="subtitle">
+                    <span></span>
+                </div>
+            </span>
+        </li>
+        <li class="line">
+            <span class="tip">EMPLOYMENT DESIRED:</span>
+            <span>
+                <button class="checkbox"></button> FULL-TIME
+                <button class="checkbox"></button> PART-TIME
+            </span>
+        </li>
+
+        <li class="line">
+            <span class="heading">EMPLOYMENT ELIGIBILITY</span>
+        </li>
+        <li class="line">
+            <span class="tip">ARE YOU A U.S. CITIZEN?:</span>
+            <span>
+                <button class="checkbox"></button> YES
+                <button class="checkbox"></button> NO*
+            </span>
+        </li>
+        <li class="line">
+            <span class="tip">*IF NO, ARE YOU ALLOWED TO WORK IN THE US?:</span>
+            <span>
+                <button class="checkbox"></button> YES
+                <button class="checkbox"></button> NO
+            </span>
+        </li>
+        <li class="line">
+            <span class="tip">HAVE YOU EVER WORKED FOR THIS EMPLOYER?:</span>
+            <span>
+                <button class="checkbox"></button> YES*
+                <button class="checkbox"></button> NO
+            </span>
+        </li>
+        <li class="line">
+            <span class="tip">*IF YES, WRITE THE START AND END DATES:</span>
+            <span class="fillbox">
+                <div class="fill"></div>
+            </span>
+        </li>
+        <li class="line">
+            <span class="tip">HAVE YOU EVER BEEN CONVICTED OF A FELONY?:</span>
+            <span>
+                <button class="checkbox"></button> YES*
+                <button class="checkbox"></button> NO
+            </span>
+        </li>
+        <li class="line">
+            <span class="tip">*IF YES, PLEASE EXPLAIN:</span>
+            <span class="fillbox">
+                <div class="fill"></div>
+            </span>
+        </li>
+    </ul>
+
+    <li class="line">
+        <span class="heading">EDUCATION</span>
+    </li>
+    <li class="line">
+        <span class="tip">HIGH SCHOOL:</span>
+        <span class="fillbox">
+            <div class="fill"></div>
+        </span>
+        <span class="tip">CITY/STATE:</span>
+        <span class="fillbox">
+            <div class="fill"></div>
+        </span>
+    </li>
+    <li class="line">
+        <span class="tip">FROM:</span>
+        <span id="special-fill">
+            <div class="fill-set"></div>
+        </span>
+        <span class="tip">TO:</span>
+        <span id="special-fill">
+            <div class="fill-set"></div>
+        </span>
+    </li>
+    <li class="line">
+        <span class="tip">GRADUATE:</span>
+        <span>
+            <button class="checkbox"></button> YES
+            <button class="checkbox"></button> NO
+        </span>
+        <span class="tip">DIPLOMA:</span>
+        <span id="special-fill">
+            <div class="fill-set"></div>
+        </span>
+    </li>
+    <li class="line">
+        <span class="tip">COLLEGE:</span>
+        <span id="special-fill">
+            <div class="fill-set"></div>
+        </span>
+        <span class="tip">CITY/STATE:</span>
+        <span id="special-fill">
+            <div class="fill-set"></div>
+        </span>
+    </li>
+    <li class="line">
+        <span class="tip">FROM:</span>
+        <span id="special-fill">
+            <div class="fill-set"></div>
+        </span>
+        <span class="tip">TO:</span>
+        <span id="special-fill">
+            <div class="fill-set"></div>
+        </span>
+    </li>
+    <li class="line">
+        <span class="tip">GRADUATE:</span>
+        <span>
+            <button class="checkbox"></button> YES
+            <button class="checkbox"></button> NO
+        </span>
+        <span class="tip">DEGREE:</span>
+        <span id="special-fill">
+            <div class="fill-set"></div>
+        </span>
+    </li>
+    
+</body>
+</html>
